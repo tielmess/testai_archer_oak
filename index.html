@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ARCHER & OAK | Organic Minimalism</title>
+    <meta
+      name="description"
+      content="Crafting a life of intentional luxury and organic permanence through literary typography, honest materials, and quiet design hierarchy."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">ARCHER & OAK</a>
+
+        <nav class="nav-links">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="philosophy.html">Philosophy</a>
+          <a class="nav-link" href="#collections">Collections</a>
+          <a class="nav-link" href="#archive">Archives</a>
+        </nav>
+
+        <div class="nav-actions">
+          <!-- Premium Theme Switcher -->
+          <button
+            class="theme-toggle-btn"
+            id="theme-toggle"
+            aria-label="Toggle light or dark theme"
+          >
+            <span class="material-symbols-outlined" id="toggle-icon"
+              >dark_mode</span
+            >
+          </button>
+          <button
+            class="btn-primary"
+            onclick="
+              document
+                .getElementById('inquire')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            Inquire
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Section 1: Hero Section -->
+      <section class="hero-section">
+        <div class="hero-bg">
+          <img
+            alt="Serene modernist architecture structure in a foggy pine forest"
+            src="img/hero-forest-architecture.png"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="display-lg">ARCHER &amp; OAK</h1>
+          <a class="btn-explore" href="#intent">Explore the Intent</a>
+        </div>
+      </section>
+
+      <!-- Section 2: The Philosophy/Intent -->
+      <section class="narrative-section" id="intent">
+        <div class="container narrative-container scroll-reveal">
+          <span class="label-sm">Our Intent</span>
+          <h2 class="headline-lg">
+            "Luxury is not the absence of simplicity, but the presence of
+            intention."
+          </h2>
+          <p class="body-lg">
+            At Archer &amp; Oak, we believe the objects we surround ourselves
+            with should possess a soul—a quiet permanence that resists the
+            ephemeral noise of modern life. Our philosophy is rooted in the
+            stoic beauty of the forest and the precision of architectural
+            thought.
+          </p>
+          <p class="body-lg">
+            Each piece in our collection is a dialogue between raw organic
+            materials and refined human craft. We design for the individual who
+            values silence, space, and the profound depth of a life lived with
+            purpose.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 3: Seasonal Collections (Bento-style Grid) -->
+      <section class="collections-section" id="collections">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <div class="section-title">
+              <h2 class="headline-lg">Seasonal Collections</h2>
+              <p class="body-md">Curated selections of timeless artifacts.</p>
+            </div>
+            <a class="link-action" href="philosophy.html">View Elements</a>
+          </div>
+
+          <div class="bento-grid">
+            <!-- Item 1: Ceramics -->
+            <div class="bento-card scroll-reveal">
+              <img
+                alt="Handcrafted obsidian-black ceramic vessel"
+                class="bento-img"
+                src="img/obsidian_ceramic_vessel.png"
+              />
+              <div class="bento-overlay">
+                <h3 class="serif-font">The Obsidian Series</h3>
+                <p class="body-md">
+                  Hand-thrown stoneware finished in volcanic glaze.
+                </p>
+                <a href="#" class="bento-link">Shop Collection</a>
+              </div>
+            </div>
+
+            <!-- Item 2: Furniture -->
+            <div
+              class="bento-card scroll-reveal"
+              style="transition-delay: 150ms"
+            >
+              <img
+                alt="Minimalist lounge chair made of blonde oak and dark forest green leather"
+                class="bento-img"
+                src="img/lounge-chair-dark-forest-green-leather.png"
+              />
+              <div class="bento-overlay">
+                <h3 class="serif-font">The Arboretum Furniture</h3>
+                <p class="body-md">
+                  Sustainably sourced oak and vegetable-tanned hide.
+                </p>
+                <a href="#" class="bento-link">Shop Collection</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: The Archive Stories -->
+      <section class="archive-section" id="archive">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <div class="section-title">
+              <h2 class="headline-lg">The Archive</h2>
+              <p class="body-md">
+                Musings on craft, history, and the natural world.
+              </p>
+            </div>
+          </div>
+
+          <div class="stories-list">
+            <!-- Story 1 -->
+            <a class="story-row scroll-reveal" href="#">
+              <div class="story-content">
+                <span class="story-vol">Volume 04 — Ecology</span>
+                <h3 class="story-title">
+                  The Reforestation of the Self: Finding Silence in the Modern
+                  Forest.
+                </h3>
+              </div>
+              <div class="story-action">
+                <span>Read Story</span>
+                <span class="story-icon">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Story 2 -->
+            <a
+              class="story-row scroll-reveal"
+              href="#"
+              style="transition-delay: 100ms"
+            >
+              <div class="story-content">
+                <span class="story-vol">Volume 03 — Material</span>
+                <h3 class="story-title">
+                  A Study of Grain: Why European White Oak Defines Permanence.
+                </h3>
+              </div>
+              <div class="story-action">
+                <span>Read Story</span>
+                <span class="story-icon">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Story 3 -->
+            <a
+              class="story-row scroll-reveal"
+              href="#"
+              style="transition-delay: 200ms"
+            >
+              <div class="story-content">
+                <span class="story-vol">Volume 02 — Design</span>
+                <h3 class="story-title">
+                  Architecture as Therapy: The Minimalist Homes of the Swiss
+                  Alps.
+                </h3>
+              </div>
+              <div class="story-action">
+                <span>Read Story</span>
+                <span class="story-icon">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Inquire / Newsletter -->
+      <section class="inquire-section" id="inquire">
+        <div class="container inquire-container scroll-reveal">
+          <h2 class="serif-font">Join the inner circle.</h2>
+          <p class="body-lg">
+            Receive seasonal journals, early access to new collections, and
+            invitations to private viewings.
+          </p>
+          <form
+            class="inquire-form"
+            onsubmit="
+              event.preventDefault();
+              alert('Thank you for your inquiry.');
+            "
+          >
+            <input
+              class="inquire-input"
+              placeholder="Your Email Address"
+              type="email"
+              required
+            />
+            <button class="btn-submit" type="submit">Inquire</button>
+          </form>
+          <p class="privacy-note">
+            Respecting your privacy is part of our philosophy.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>ARCHER &amp; OAK</h3>
+            <p class="body-md">
+              Crafting a life of intentional luxury and organic permanence.
+            </p>
+          </div>
+          <div class="footer-nav">
+            <div class="footer-nav-col">
+              <h4>Collections</h4>
+              <ul>
+                <li><a href="#">Furniture</a></li>
+                <li><a href="#">Ceramics</a></li>
+                <li><a href="#">Textiles</a></li>
+              </ul>
+            </div>
+            <div class="footer-nav-col">
+              <h4>Information</h4>
+              <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Press Kit</a></li>
+                <li><a href="#">Sustainability</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="copyright">
+            © 2026 ARCHER &amp; OAK. ALL RIGHTS RESERVED.
+          </div>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Unified Application Logic Script -->
+    <script>
+      // --- 1. Premium Theme Switcher Engine ---
+      const themeToggle = document.getElementById("theme-toggle");
+      const toggleIcon = document.getElementById("toggle-icon");
+      const htmlElement = document.documentElement;
+
+      // Check saved theme or system preference
+      const savedTheme = localStorage.getItem("theme");
+      const systemTheme = window.matchMedia("(prefers-color-scheme: dark)")
+        .matches
+        ? "dark"
+        : "light";
+      const activeTheme = savedTheme || systemTheme;
+
+      // Set theme initial state
+      htmlElement.setAttribute("data-theme", activeTheme);
+      updateThemeIcon(activeTheme);
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme = htmlElement.getAttribute("data-theme");
+        const newTheme = currentTheme === "light" ? "dark" : "light";
+
+        htmlElement.setAttribute("data-theme", newTheme);
+        localStorage.setItem("theme", newTheme);
+        updateThemeIcon(newTheme);
+      });
+
+      function updateThemeIcon(theme) {
+        if (theme === "dark") {
+          toggleIcon.textContent = "light_mode";
+        } else {
+          toggleIcon.textContent = "dark_mode";
+        }
+      }
+
+      // --- 2. Intersection Observer Reveal Engine ---
+      const revealOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, revealOptions);
+
+      document
+        .querySelectorAll(".scroll-reveal")
+        .forEach((el) => revealObserver.observe(el));
+    </script>
+  </body>
+</html>
